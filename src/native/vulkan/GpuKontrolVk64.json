@@ -1,0 +1,13 @@
+{
+  "file_format_version": "1.2.0",
+  "layer": {
+    "name": "VK_LAYER_GPUKONTROL_limiter_64",
+    "type": "GLOBAL",
+    "library_path": ".\\GkVulkan64.dll",
+    "api_version": "1.3.0",
+    "implementation_version": "1",
+    "description": "Komuta Merkezi FPS limiter and frame statistics",
+    "functions": { "vkNegotiateLoaderLayerInterfaceVersion": "vkNegotiateLoaderLayerInterfaceVersion" },
+    "disable_environment": { "DISABLE_GPUKONTROL_VK": "1" }
+  }
+}
