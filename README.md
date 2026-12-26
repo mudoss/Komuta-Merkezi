@@ -17,6 +17,16 @@ and Turkish**, following the Windows theme, accent colour and Windows 10/11 styl
 ![C++](https://img.shields.io/badge/native-C%2B%2B-00599C)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
+## Screenshots
+
+| Command Center (dashboard) | OSD editor |
+| --- | --- |
+| ![Dashboard](docs/screenshots/dashboard.png) | ![OSD editor](docs/screenshots/osd-editor.png) |
+
+| Settings |
+| --- |
+| ![Settings](docs/screenshots/settings.png) |
+
 ## Download
 
 - **`Komuta Merkezi.exe`** — portable, self-contained (no .NET installation needed), runs with administrator rights.
