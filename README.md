@@ -1,5 +1,7 @@
 # Komuta Merkezi
 
+![Preview](docs/screenshots/dashboard.png)
+
 Komuta Merkezi is an all-in-one GPU monitoring, AMD tuning, and in-game OSD utility.
 
 ## What It Is Used For
@@ -13,6 +15,18 @@ Komuta Merkezi combines GPU/CPU hardware monitoring, AMD performance tuning, an 
 - **⚡ AMD Tuning**: Fine-tune clock speeds, voltages, and fan curves.
 - **🖥️ In-Game OSD**: Real-time performance overlay while gaming.
 - **⏱️ FPS Limiter**: Control frame rates for smoother gameplay.
+
+---
+
+## Screenshots / Previews
+
+![Preview](docs/screenshots/dashboard.png)
+
+![Preview](docs/screenshots/osd-editor.png)
+
+![Preview](docs/screenshots/settings.png)
+
+![Preview](installer/wizard-side.png)
 
 ---
 
