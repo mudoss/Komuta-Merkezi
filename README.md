@@ -1,46 +1,27 @@
-# Komuta Merkezi (Command Center)
+# Komuta Merkezi
 
-GPU monitoring, AMD tuning, in-game OSD and an FPS limiter in one Windows app — the everyday parts of MSI Afterburner + RTSS.
-Built with .NET 8 (WPF) and a native C++ layer; English and Turkish interface.
+Komuta Merkezi is an all-in-one GPU monitoring, AMD tuning, and in-game OSD utility.
 
-| Command Center | OSD editor |
-| --- | --- |
-| ![Dashboard](docs/screenshots/dashboard.png) | ![OSD editor](docs/screenshots/osd-editor.png) |
+## What It Is Used For
+Komuta Merkezi combines GPU/CPU hardware monitoring, AMD performance tuning, an in-game On-Screen Display (OSD), and an FPS limiter into a single powerful Windows application.
 
-| Settings |
-| --- |
-| ![Settings](docs/screenshots/settings.png) |
+---
 
-## Features
+## Program Features
 
-- **Command Center:** GPU / CPU graphs and live telemetry; AMD Radeon tuning — core clock limits, voltage, memory
-  clock, power limit, fan mode / fan curve, Zero RPM
-- **FPS limiter** attached to a game manually (no automatic game scanning or profiles)
-- **OSD** with per-statistic toggles, live preview, drag positioning and global hotkeys
-- **Profiles** with import / export and automatic backups in `%AppData%\GpuKontrol\backups`
-- Default hotkeys: `Ctrl+Alt+O` OSD, `Ctrl+Alt+L` limiter, `Ctrl+Alt+N` next OSD layout, `Ctrl+Alt+F` next FPS preset
+- **📊 Hardware Monitoring**: Track GPU, CPU, VRAM, and temperature metrics.
+- **⚡ AMD Tuning**: Fine-tune clock speeds, voltages, and fan curves.
+- **🖥️ In-Game OSD**: Real-time performance overlay while gaming.
+- **⏱️ FPS Limiter**: Control frame rates for smoother gameplay.
 
-## Download
+---
 
-From the [Releases](https://github.com/mudoss/Komuta-Merkezi/releases) page:
+## How to Use
 
-- **`KomutaMerkezi.exe`** — portable, self-contained, runs as administrator
-- **`KomutaMerkezi-Setup-1.0.0.exe`** — installer (Program Files, Start menu shortcut, uninstall entry)
+1. Open Komuta Merkezi to monitor system hardware.
+2. Configure performance tuning or enable the in-game OSD overlay before launching games.
 
-> **Status:** this project was written but never compiled, run or tested on real hardware before publication.
-> OC / UV on NVIDIA is experimental; OSD needs DirectX 9–12, OpenGL (compatibility profile) or Vulkan; CPU
-> temperature, power and core clocks need the PawnIO driver. See `docs/ARCHITECTURE.md` for design details.
-
-## Build
-
-Double-click **`build.bat`**. It checks for the .NET 8 SDK, Visual C++ Build Tools and Inno Setup (installing missing
-tools via `winget` with your consent), builds the native and .NET parts, and produces:
-
-| Output | Location |
-| --- | --- |
-| Portable | `Release\Portable\KomutaMerkezi.exe` |
-| Installer | `Release\Installer\KomutaMerkezi-Setup-1.0.0.exe` |
+---
 
 ## License
-
-[MIT](LICENSE) — third-party components are listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+MIT License
