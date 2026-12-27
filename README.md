@@ -1,7 +1,5 @@
 # Komuta Merkezi
 
-![Preview](docs/screenshots/dashboard.png)
-
 Komuta Merkezi is an all-in-one GPU monitoring, AMD tuning, and in-game OSD utility.
 
 ## What It Is Used For
