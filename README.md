@@ -1,59 +1,59 @@
 # Komuta Merkezi
 
-Komuta Merkezi is an all-in-one GPU monitoring, AMD tuning, and in-game OSD utility.
+Komuta Merkezi; GPU izleme, AMD ayarları, oyun içi OSD ve FPS sınırlayıcıyı tek programda toplayan bir araçtır.
 
-## What It Is Used For
-Komuta Merkezi combines GPU/CPU hardware monitoring, AMD performance tuning, an in-game On-Screen Display (OSD), and an FPS limiter into a single powerful Windows application.
-
----
-
-## Program Features
-
-- **📊 Hardware Monitoring**: Track GPU, CPU, VRAM, and temperature metrics.
-- **⚡ AMD Tuning**: Fine-tune clock speeds, voltages, and fan curves.
-- **🖥️ In-Game OSD**: Real-time performance overlay while gaming.
-- **⏱️ FPS Limiter**: Control frame rates for smoother gameplay.
-- **🎛️ Profiles & safe apply**: save and apply GPU profiles; if applying a setting fails, the previous settings are restored.
-- **🧩 OSD editor**: design your own overlay — which values to show, their colours and positions — and preview it live.
-- **🎮 Global hotkeys**: toggle the OSD or the FPS limiter while in a game (defaults: `Home` = OSD, `End` = FPS limiter); every hotkey can be changed in Settings.
-- **🖥️ Works in many games**: the overlay and limiter support Vulkan, DirectX 12, DirectX 11 and OpenGL games; OSD and FPS limiter are independent of each other.
-- **🌐 Turkish & English**, tray icon and a dark interface.
+## Ne İşe Yarar
+Komuta Merkezi; işlemci ve ekran kartı kullanımını, sıcaklıkları ve bellek değerlerini izler; AMD kartlarda hız, voltaj ve fan ayarlarını yapar; oyun sırasında ekranın üstünde performans katmanı (OSD) gösterir ve kare hızını sınırlar.
 
 ---
 
-## Screenshots / Previews
+## Program Özellikleri
 
-![Preview](docs/screenshots/dashboard.png)
-
-![Preview](docs/screenshots/osd-editor.png)
-
-![Preview](docs/screenshots/settings.png)
-
-![Preview](installer/wizard-side.png)
-
----
-
-## How to Use
-
-1. Open Komuta Merkezi to monitor system hardware.
-2. Configure performance tuning or enable the in-game OSD overlay before launching games.
+- **📊 Donanım izleme**: GPU, CPU, VRAM ve sıcaklık değerleri.
+- **⚡ AMD ayarları**: saat hızı, voltaj ve fan eğrisini ince ayar.
+- **🖥️ Oyun içi OSD**: oyun oynarken gerçek zamanlı performans katmanı.
+- **⏱️ FPS sınırlayıcı**: daha akıcı oyun için kare hızını sınırlayın.
+- **🎛️ Profiller ve güvenli uygulama**: GPU profillerini kaydedip uygulayın; bir ayar uygulanamazsa önceki ayarlar geri yüklenir.
+- **🧩 OSD düzenleyici**: kendi katmanınızı tasarlayın — hangi değerler, hangi renk ve konumda — ve canlı önizleyin.
+- **🎮 Genel kısayollar**: oyundayken OSD'yi ya da FPS sınırlayıcıyı açıp kapatın (varsayılan: `Home` = OSD, `End` = FPS sınırlayıcı); her kısayol Ayarlar'dan değiştirilebilir.
+- **🖥️ Birçok oyunda çalışır**: OSD ve sınırlayıcı Vulkan, DirectX 12, DirectX 11 ve OpenGL oyunlarını destekler; OSD ile FPS sınırlayıcı birbirinden bağımsızdır.
+- **🌐 Türkçe ve İngilizce**, tepsi simgesi ve koyu arayüz.
 
 ---
 
-## Download & Install
+## Ekran Görüntüleri
 
-1. Download `KomutaMerkezi-Setup-1.0.0.exe` from the [Releases](https://github.com/mudoss/Komuta-Merkezi/releases) page and run it (administrator permission is required); `KomutaMerkezi.exe` is the portable build.
-2. The setup silently installs the **PawnIO** sensor driver used for CPU temperature, power and clock readings. Without it, CPU temperature and power may not be shown.
-3. Requires 64-bit Windows 10 or 11. AMD tuning needs a supported AMD GPU / driver; monitoring also works with NVIDIA.
-4. If Windows blocks the driver on your PC, run `sertifikaya-guven.bat` as administrator once.
+![Pano](docs/screenshots/dashboard.png)
+
+![OSD düzenleyici](docs/screenshots/osd-editor.png)
+
+![Ayarlar](docs/screenshots/settings.png)
+
+![Kurulum](installer/wizard-side.png)
 
 ---
 
-## License
+## Nasıl Kullanılır
 
-Komuta Merkezi is licensed under the **PolyForm Noncommercial License 1.0.0** — see [LICENSE](LICENSE) or <https://polyformproject.org/licenses/noncommercial/1.0.0>.
+1. Komuta Merkezi'ni açıp donanım değerlerinizi izleyin.
+2. Performans ayarlarını yapın ya da oyuna girmeden önce OSD'yi açın.
 
-- **Allowed:** personal and other non-commercial use (study, hobby projects, private entertainment, research, non-commercial organizations).
-- **Not allowed:** commercial use, commercial distribution, or selling the software.
+---
 
-Copyright (c) 2026 mudoss. For commercial licensing, contact the author.
+## İndirme ve Kurulum
+
+1. [Releases](https://github.com/mudoss/Komuta-Merkezi/releases) sayfasından `KomutaMerkezi-Setup-1.0.0.exe` indirip çalıştırın (yönetici izni gerekir); `KomutaMerkezi.exe` taşınabilir sürümdür.
+2. Kurulum, CPU sıcaklığı, gücü ve hızları için gereken **PawnIO** sensör sürücüsünü sessizce kurar. Bu sürücü olmadan CPU sıcaklığı ve gücü görünmeyebilir.
+3. 64 bit Windows 10 veya 11 gerekir. AMD ayarları desteklenen bir AMD ekran kartı / sürücüsü ister; izleme NVIDIA ile de çalışır.
+4. Windows sürücüyü sizin bilgisayarınızda engelliyorsa `sertifikaya-guven.bat` dosyasını bir kez yönetici olarak çalıştırın.
+
+---
+
+## Lisans
+
+Komuta Merkezi **PolyForm Noncommercial License 1.0.0** ile lisanslıdır — bkz. [LICENSE](LICENSE) veya <https://polyformproject.org/licenses/noncommercial/1.0.0>.
+
+- **İzin verilen:** kişisel ve diğer ticari olmayan kullanım (inceleme, hobi projeleri, özel eğlence, araştırma, ticari olmayan kuruluşlar).
+- **Yasak:** ticari kullanım, ticari dağıtım ve programın satılması.
+
+Copyright (c) 2026 mudoss. Ticari lisans için yazarla iletişime geçin.
